@@ -2,18 +2,11 @@
 
 A responsive, dependency-free event website for **Akihero Calex Niya Leynes** and his christening on **Sunday, December 6, 2026 at 11:00 AM**.
 
-## What changed in this version
-- Faces are no longer cropped: the hero uses a face-centered crop (assets/hero-face.jpg) and every other photo has a focal point (--fp on the <img> in index.html).
-- Dark, futuristic look: starfield with shooting stars, glowing orbit ring, glass panels, cursor glow, 3D tilt on cards and photos, scroll reveals, glowing countdown.
-- Background music (assets/music.mp3, an original soft lullaby loop) with a play/pause button and equalizer.
-- Autoplay: the page tries to play on load. Browsers block sound until a person interacts, so a "Tap to enter" screen starts the music with one tap.
-- To use your own song, replace assets/music.mp3 with your file of the same name.
-
 ## Features
 - Editorial-style responsive design with mobile navigation
 - Live countdown using the Philippines time zone (UTC+8)
 - Event details with the supplied Google Maps links
-- Ninong and Ninang lists from the supplied event notes
+- Ninong and Ninang lists (19 ninang, 11 ninong)
 - Photo gallery using the supplied family photos
 - Accessible landmarks, descriptive image alt text, reduced-motion support, and basic social sharing metadata
 
@@ -40,3 +33,8 @@ A GitHub Actions workflow is also included at `.github/workflows/pages.yml` for 
 - Confirm the exact spelling/capitalization of all godparents' names.
 - The church and reception are linked to the Google Maps URLs provided in the event notes. Add venue names or street addresses if you'd like them displayed.
 - Add RSVP contact details if you want guests to RSVP online. No RSVP contact was included in the supplied materials.
+
+## Futuristic edition
+- Dark neon-blue theme, animated particle network, aurora, grid floor, 3D-tilt hero photo, scroll reveals.
+- Background music (`assets/music.mp3`) tries to autoplay on load. Browsers often block sound until the first tap, so an "Enter" screen appears when blocked; any tap/key/scroll starts the music. A floating button mutes/unmutes.
+- Hero uses `assets/hero-face.jpg` (square face crop); gallery photos have per-image focal points so faces stay visible.
