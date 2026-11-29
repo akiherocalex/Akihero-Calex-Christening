@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#DCEBFA">
+  <meta name="theme-color" content="#050B1A">
   <meta name="description" content="Join us as we celebrate the christening of Akihero Calex Niya Leynes on December 6, 2026.">
   <meta property="og:title" content="Akihero's Christening — December 6, 2026">
   <meta property="og:description" content="A little blessing, a lifetime of love. Celebrate with us.">
@@ -11,11 +11,15 @@
   <title>Akihero's Christening | December 6, 2026</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script defer src="script.js"></script>
 </head>
 <body>
+  <canvas id="stars" aria-hidden="true"></canvas><div class="glow" aria-hidden="true"></div>
+  <div class="gate" id="gate" role="dialog" aria-label="Enter the invitation"><div class="gate-orb"></div><p>You're invited</p><h2>Akihero's Christening</h2><button class="gate-btn" id="enter">Tap to enter &amp; play music</button></div>
+  <audio id="bgm" src="assets/music.mp3" loop preload="auto" autoplay></audio>
+  <button class="music" id="music" aria-label="Pause music" aria-pressed="true"><i></i><i></i><i></i><i></i></button>
   <div class="announcement"><span class="tiny-star">✳</span> A day of faith, family & forever <span class="tiny-star">✳</span></div>
   <header class="site-header">
     <a class="brand" href="#home" aria-label="Akihero's Christening home"><span class="brand-mark">A</span><span>AKIhero <small>THE CHRISTENING</small></span></a>
@@ -37,7 +41,7 @@
         <a class="button button-dark" href="#details">Event details <span>↘</span></a>
       </div>
       <div class="hero-visual">
-        <div class="photo-frame"><img src="assets/akihero-02.jpg" alt="Akihero smiling in a yellow outfit" fetchpriority="high"></div>
+        <div class="photo-frame orb"><img src="assets/hero-face.jpg" alt="Akihero resting in his teddy bear outfit" fetchpriority="high"></div>
         <div class="photo-stamp"><span>✳</span><small>OUR LITTLE<br>BLESSING</small></div>
         <div class="hero-caption">A day to cherish, a memory to keep.</div>
       </div>
@@ -59,7 +63,7 @@
         <p class="body-copy">A child's christening is more than a ceremony. It is a promise of faith, a celebration of family, and the beginning of a journey guided by love. We would be honored to have you with us as we welcome Akihero into this meaningful milestone.</p>
         <div class="parents"><div><span>PROUD FATHER</span><strong>Christopher P. Leynes</strong></div><div><span>PROUD MOTHER</span><strong>Raja Kimjie S. Niya</strong></div></div>
       </div>
-      <div class="intro-photo"><img src="assets/akihero-06.jpg" alt="Akihero resting beside his teddy bears" loading="lazy"><span class="photo-index">A LITTLE MOMENT · 01</span></div>
+      <div class="intro-photo"><img src="assets/akihero-06.jpg" style="--fp:75% 28%" alt="Akihero resting beside his teddy bears" loading="lazy"><span class="photo-index">A LITTLE MOMENT · 01</span></div>
     </section>
 
     <section class="details-section section-pad" id="details">
@@ -105,12 +109,12 @@
     <section class="gallery-section section-pad" id="gallery">
       <div class="section-kicker">04 / LITTLE MOMENTS</div>
       <div class="gallery-heading"><div><p class="script-note">Growing in grace</p><h2>Our favorite little<br><em>reasons to smile.</em></h2></div><p class="body-copy">A few snapshots of the little one at the heart of this celebration.</p></div>
-      <div class="gallery">
-        <figure class="gallery-large"><img src="assets/akihero-01.jpg" alt="Akihero in a cozy teddy bear setup" loading="lazy"><figcaption>Sweet beginnings</figcaption></figure>
-        <figure><img src="assets/akihero-04.jpg" alt="Akihero in his yellow duck outfit" loading="lazy"><figcaption>Little sunshine</figcaption></figure>
-        <figure><img src="assets/akihero-05.jpg" alt="Akihero relaxing in his yellow outfit" loading="lazy"><figcaption>Pure joy</figcaption></figure>
-        <figure><img src="assets/akihero-03.jpg" alt="Akihero smiling softly" loading="lazy"><figcaption>Our little wonder</figcaption></figure>
-        <figure><img src="assets/akihero-07.jpg" alt="Akihero sleeping peacefully" loading="lazy"><figcaption>Peaceful dreams</figcaption></figure>
+      <div class="gallery tilt-group">
+        <figure class="gallery-large"><img src="assets/akihero-01.jpg" style="--fp:62% 25%" alt="Akihero asleep in his teddy bear outfit" loading="lazy"><figcaption>Sweet beginnings</figcaption></figure>
+        <figure><img src="assets/akihero-04.jpg" style="--fp:76% 15%" alt="Akihero in his yellow duck outfit" loading="lazy"><figcaption>Little sunshine</figcaption></figure>
+        <figure><img src="assets/akihero-05.jpg" style="--fp:87% 47%" alt="Akihero relaxing in his yellow outfit" loading="lazy"><figcaption>Pure joy</figcaption></figure>
+        <figure><img src="assets/akihero-03.jpg" style="--fp:80% 80%" alt="Akihero smiling softly" loading="lazy"><figcaption>Our little wonder</figcaption></figure>
+        <figure><img src="assets/akihero-07.jpg" style="--fp:56% 50%" alt="Akihero sleeping peacefully" loading="lazy"><figcaption>Peaceful dreams</figcaption></figure>
       </div>
     </section>
 

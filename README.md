@@ -2,6 +2,13 @@
 
 A responsive, dependency-free event website for **Akihero Calex Niya Leynes** and his christening on **Sunday, December 6, 2026 at 11:00 AM**.
 
+## What changed in this version
+- Faces are no longer cropped: the hero uses a face-centered crop (assets/hero-face.jpg) and every other photo has a focal point (--fp on the <img> in index.html).
+- Dark, futuristic look: starfield with shooting stars, glowing orbit ring, glass panels, cursor glow, 3D tilt on cards and photos, scroll reveals, glowing countdown.
+- Background music (assets/music.mp3, an original soft lullaby loop) with a play/pause button and equalizer.
+- Autoplay: the page tries to play on load. Browsers block sound until a person interacts, so a "Tap to enter" screen starts the music with one tap.
+- To use your own song, replace assets/music.mp3 with your file of the same name.
+
 ## Features
 - Editorial-style responsive design with mobile navigation
 - Live countdown using the Philippines time zone (UTC+8)
