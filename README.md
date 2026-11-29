@@ -6,7 +6,7 @@ A responsive, dependency-free event website for **Akihero Calex Niya Leynes** an
 - Editorial-style responsive design with mobile navigation
 - Live countdown using the Philippines time zone (UTC+8)
 - Event details with the supplied Google Maps links
-- Ninong and Ninang lists (19 ninang, 11 ninong)
+- Ninong and Ninang lists (19 ninang, 12 ninong)
 - Photo gallery using the supplied family photos
 - Accessible landmarks, descriptive image alt text, reduced-motion support, and basic social sharing metadata
 
